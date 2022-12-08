@@ -1,0 +1,42 @@
+## KInference Core backend supported operators:
+
+### ai.onnx
+
+- [ ] [Abs](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Abs)
+- [ ] [Acos](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acos)
+- [ ] [Acosh](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acosh)
+- [ ] [Add](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Add)
+- [ ] [And](https://github.com/onnx/onnx/blob/main/docs/Operators.md#And)
+- [ ] [ArgMax](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ArgMax)
+- [ ] [ArgMin](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ArgMin)
+- [ ] [Asin](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Asin)
+- [ ] [Asinh](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Asinh)
+- [ ] [Atan](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Atan)
+- [ ] [Atanh](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Atanh)
+- [ ] [AveragePool](https://github.com/onnx/onnx/blob/main/docs/Operators.md#AveragePool)
+- [ ] [BatchNormalization](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BatchNormalization)
+- [ ] [BitShift](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BitShift)
+- [ ] [BitwiseAnd](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BitwiseAnd)
+- [ ] [BitwiseNot](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BitwiseNot)
+- [ ] [BitwiseOr](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BitwiseOr)
+- [ ] [BitwiseXor](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BitwiseXor)
+- [ ] [Cast](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Cast)
+- [ ] [Ceil](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Ceil)
+- [ ] [Col2Im](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Col2Im)
+- [ ] [Compress](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Compress)
+- [ ] [Concat](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Concat)
+- [ ] [ConcatFromSequence](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ConcatFromSequence)
+- [ ] [Constant](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Constant)
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
