@@ -2,9 +2,9 @@
 
 _Common operators:_
 
-- [ ] [Abs](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Abs)
-- [ ] [Acos](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acos)
-- [ ] [Acosh](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acosh)
+- [x] [Abs](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Abs)
+- [x] [Acos](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acos)
+- [x] [Acosh](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acosh)
 - [x] [Add](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Add)
 - [ ] [And](https://github.com/onnx/onnx/blob/main/docs/Operators.md#And)
 - [x] [ArgMax](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ArgMax)
