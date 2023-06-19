@@ -48,7 +48,7 @@ _Common operators:_
 - [ ] [EyeLike](https://github.com/onnx/onnx/blob/main/docs/Operators.md#EyeLike)
 - [x] [Flatten](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Flatten)
 - [ ] [Floor](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Floor)
-- [ ] [GRU](https://github.com/onnx/onnx/blob/main/docs/Operators.md#GRU)
+- [x] [GRU](https://github.com/onnx/onnx/blob/main/docs/Operators.md#GRU)
 - [x] [Gather](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Gather)
 - [x] [GatherElements](https://github.com/onnx/onnx/blob/main/docs/Operators.md#GatherElements)
 - [x] [GatherND](https://github.com/onnx/onnx/blob/main/docs/Operators.md#GatherND)
@@ -65,7 +65,7 @@ _Common operators:_
 - [ ] [IsInf](https://github.com/onnx/onnx/blob/main/docs/Operators.md#IsInf)
 - [ ] [IsNaN](https://github.com/onnx/onnx/blob/main/docs/Operators.md#IsNaN)
 - [ ] [LRN](https://github.com/onnx/onnx/blob/main/docs/Operators.md#LRN)
-- [ ] [LSTM](https://github.com/onnx/onnx/blob/main/docs/Operators.md#LSTM)
+- [x] [LSTM](https://github.com/onnx/onnx/blob/main/docs/Operators.md#LSTM)
 - [x] [Less](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Less)
 - [x] [Log](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Log)
 - [x] [Loop](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Loop)
@@ -210,7 +210,7 @@ _Functions_:
 - [ ] [ai.onnx.ml.Scaler](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.Scaler)
 - [ ] [ai.onnx.ml.TreeEnsembleClassifier](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.TreeEnsembleClassifier)
 - [ ] [ai.onnx.ml.TreeEnsembleRegressor](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.TreeEnsembleRegressor)
-- [ ] [ai.onnx.ml.ZipMap](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.ZipMap)
+- [x] [ai.onnx.ml.ZipMap](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.ZipMap)
 
 ### com.microsoft
 
