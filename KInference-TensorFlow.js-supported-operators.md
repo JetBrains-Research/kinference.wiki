@@ -47,7 +47,7 @@ _Common operators:_
 - [x] [Expand](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Expand)
 - [ ] [EyeLike](https://github.com/onnx/onnx/blob/main/docs/Operators.md#EyeLike)
 - [x] [Flatten](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Flatten)
-- [ ] [Floor](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Floor)
+- [x] [Floor](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Floor)
 - [x] [GRU](https://github.com/onnx/onnx/blob/main/docs/Operators.md#GRU)
 - [x] [Gather](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Gather)
 - [x] [GatherElements](https://github.com/onnx/onnx/blob/main/docs/Operators.md#GatherElements)
