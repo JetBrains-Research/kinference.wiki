@@ -58,7 +58,7 @@ _Common operators:_
 - [ ] [GlobalMaxPool](https://github.com/onnx/onnx/blob/main/docs/Operators.md#GlobalMaxPool)
 - [x] [Greater](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Greater)
 - [ ] [GridSample](https://github.com/onnx/onnx/blob/main/docs/Operators.md#GridSample)
-- [ ] [Hardmax](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Hardmax)
+- [x] [Hardmax](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Hardmax)
 - [x] [Identity](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Identity)
 - [x] [If](https://github.com/onnx/onnx/blob/main/docs/Operators.md#If)
 - [ ] [InstanceNormalization](https://github.com/onnx/onnx/blob/main/docs/Operators.md#InstanceNormalization)
