@@ -150,7 +150,7 @@ _Common operators:_
 - [x] [Unsqueeze](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Unsqueeze)
 - [ ] [Upsample](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Upsample) (deprecated)
 - [x] [Where](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Where)
-- [ ] [Xor](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Xor)
+- [x] [Xor](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Xor)
 
 _Functions_:
 - [ ] [Bernoulli](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Bernoulli)
@@ -208,8 +208,8 @@ _Functions_:
 - [ ] [ai.onnx.ml.SVMClassifier](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.SVMClassifier)
 - [ ] [ai.onnx.ml.SVMRegressor](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.SVMRegressor)
 - [ ] [ai.onnx.ml.Scaler](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.Scaler)
-- [ ] [ai.onnx.ml.TreeEnsembleClassifier](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.TreeEnsembleClassifier)
-- [ ] [ai.onnx.ml.TreeEnsembleRegressor](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.TreeEnsembleRegressor)
+- [x] [ai.onnx.ml.TreeEnsembleClassifier](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.TreeEnsembleClassifier)
+- [x] [ai.onnx.ml.TreeEnsembleRegressor](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.TreeEnsembleRegressor)
 - [x] [ai.onnx.ml.ZipMap](https://github.com/onnx/onnx/blob/main/docs/Operators-ml.md#ai.onnx.ml.ZipMap)
 
 ### com.microsoft
