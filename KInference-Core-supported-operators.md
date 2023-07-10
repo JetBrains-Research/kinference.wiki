@@ -150,7 +150,7 @@ _Common operators:_
 - [x] [Unsqueeze](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Unsqueeze)
 - [ ] [Upsample](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Upsample) (deprecated)
 - [x] [Where](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Where)
-- [ ] [Xor](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Xor)
+- [x] [Xor](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Xor)
 
 _Functions_:
 - [ ] [Bernoulli](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Bernoulli)
