@@ -73,7 +73,7 @@ _Common operators:_
 - [ ] [LpPool](https://github.com/onnx/onnx/blob/main/docs/Operators.md#LpPool)
 - [x] [MatMul](https://github.com/onnx/onnx/blob/main/docs/Operators.md#MatMul)
 - [x] [MatMulInteger](https://github.com/onnx/onnx/blob/main/docs/Operators.md#MatMulInteger)
-- [ ] [Max](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Max)
+- [x] [Max](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Max)
 - [ ] [MaxPool](https://github.com/onnx/onnx/blob/main/docs/Operators.md#MaxPool)
 - [ ] [MaxRoiPool](https://github.com/onnx/onnx/blob/main/docs/Operators.md#MaxRoiPool)
 - [ ] [MaxUnpool](https://github.com/onnx/onnx/blob/main/docs/Operators.md#MaxUnpool)
