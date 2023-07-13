@@ -145,7 +145,7 @@ _Common operators:_
 - [x] [Tile](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Tile)
 - [ ] [TopK](https://github.com/onnx/onnx/blob/main/docs/Operators.md#TopK)
 - [x] [Transpose](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Transpose)
-- [ ] [Trilu](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Trilu)
+- [x] [Trilu](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Trilu)
 - [ ] [Unique](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Unique)
 - [x] [Unsqueeze](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Unsqueeze)
 - [ ] [Upsample](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Upsample) (deprecated)
