@@ -139,7 +139,7 @@ _Common operators:_
 - [ ] [StringNormalizer](https://github.com/onnx/onnx/blob/main/docs/Operators.md#StringNormalizer)
 - [x] [Sub](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Sub)
 - [ ] [Sum](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Sum)
-- [ ] [Tan](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Tan)
+- [x] [Tan](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Tan)
 - [x] [Tanh](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Tanh)
 - [ ] [TfIdfVectorizer](https://github.com/onnx/onnx/blob/main/docs/Operators.md#TfIdfVectorizer)
 - [x] [Tile](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Tile)
