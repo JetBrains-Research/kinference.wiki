@@ -126,7 +126,7 @@ _Common operators:_
 - [x] [SequenceLength](https://github.com/onnx/onnx/blob/main/docs/Operators.md#SequenceLength)
 - [ ] [SequenceMap](https://github.com/onnx/onnx/blob/main/docs/Operators.md#SequenceMap)
 - [x] [Shape](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Shape)
-- [x] [Shrik] (https://github.com/onnx/onnx/blob/main/docs/Operators.md#Shrink)
+- [ ] [Shrik] (https://github.com/onnx/onnx/blob/main/docs/Operators.md#Shrink)
 - [x] [Sigmoid](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Sigmoid)
 - [x] [Sign](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Sign)
 - [x] [Sin](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Sin)
