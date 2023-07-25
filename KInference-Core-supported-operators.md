@@ -124,7 +124,6 @@ _Common operators:_
 - [x] [SequenceErase](https://github.com/onnx/onnx/blob/main/docs/Operators.md#SequenceErase)
 - [x] [SequenceInsert](https://github.com/onnx/onnx/blob/main/docs/Operators.md#SequenceInsert)
 - [x] [SequenceLength](https://github.com/onnx/onnx/blob/main/docs/Operators.md#SequenceLength)
-- [ ] [SequenceMap](https://github.com/onnx/onnx/blob/main/docs/Operators.md#SequenceMap)
 - [x] [Shape](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Shape)
 - [x] [Sigmoid](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Sigmoid)
 - [x] [Sign](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Sign)
