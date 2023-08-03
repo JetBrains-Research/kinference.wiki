@@ -112,7 +112,7 @@ _Common operators:_
 - [x] [ReduceMin](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ReduceMin)
 - [x] [ReduceProd](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ReduceProd)
 - [x] [ReduceSum](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ReduceSum)
-- [x] [ReduceSum](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ReduceSumSquare)
+- [x] [ReduceSumSquare](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ReduceSumSquare)
 - [x] [Reshape](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Reshape)
 - [ ] [Resize](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Resize)
 - [ ] [ReverseSequence](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ReverseSequence)
