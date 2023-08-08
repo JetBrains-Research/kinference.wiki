@@ -13,7 +13,7 @@ _Common operators:_
 - [x] [Asinh](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Asinh)
 - [x] [Atan](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Atan)
 - [x] [Atanh](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Atanh)
-- [ ] [AveragePool](https://github.com/onnx/onnx/blob/main/docs/Operators.md#AveragePool)
+- [x] [AveragePool](https://github.com/onnx/onnx/blob/main/docs/Operators.md#AveragePool)
 - [ ] [BatchNormalization](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BatchNormalization)
 - [x] [BitShift](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BitShift)
 - [x] [BitwiseAnd](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BitwiseAnd)
