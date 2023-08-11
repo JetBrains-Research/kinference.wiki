@@ -1,5 +1,5 @@
 ### ai.onnx
-#### Supported ops: 108/186
+#### Supported ops: 109/186
 _Common operators_:
 - [x] [Abs](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Abs)
 - [x] [Acos](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acos)
@@ -118,7 +118,7 @@ _Common operators_:
 - [x] [ReduceSum](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ReduceSum)
 - [x] [Reshape](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Reshape)
 - [ ] [Resize](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Resize)
-- [ ] [ReverseSequence](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ReverseSequence)
+- [x] [ReverseSequence](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ReverseSequence)
 - [ ] [RoiAlign](https://github.com/onnx/onnx/blob/main/docs/Operators.md#RoiAlign)
 - [x] [Round](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Round)
 - [ ] [STFT](https://github.com/onnx/onnx/blob/main/docs/Operators.md#STFT)
