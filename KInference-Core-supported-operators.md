@@ -1,5 +1,5 @@
 ### ai.onnx
-#### Supported ops: 117/186
+#### Supported ops: 118/186
 _Common operators_:
 - [x] [Abs](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Abs)
 - [x] [Acos](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acos)
@@ -25,7 +25,7 @@ _Common operators_:
 - [x] [Ceil](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Ceil)
 - [x] [Celu](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Celu)
 - [ ] [CenterCropPad](https://github.com/onnx/onnx/blob/main/docs/Operators.md#CenterCropPad)
-- [ ] [Clip](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Clip)
+- [x] [Clip](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Clip)
 - [ ] [Col2Im](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Col2Im)
 - [ ] [Compress](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Compress)
 - [x] [Concat](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Concat)
