@@ -1,5 +1,5 @@
 ### ai.onnx
-#### Supported ops: 120/186
+#### Supported ops: 121/186
 _Common operators_:
 - [x] [Abs](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Abs)
 - [x] [Acos](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acos)
@@ -87,7 +87,7 @@ _Common operators_:
 - [x] [Mean](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Mean)
 - [ ] [MelWeightMatrix](https://github.com/onnx/onnx/blob/main/docs/Operators.md#MelWeightMatrix)
 - [x] [Min](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Min)
-- [ ] [Mod](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Mod)
+- [x] [Mod](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Mod)
 - [x] [Mul](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Mul)
 - [ ] [Multinomial](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Multinomial)
 - [x] [Neg](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Neg)
