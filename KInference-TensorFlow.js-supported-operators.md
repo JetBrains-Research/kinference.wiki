@@ -1,5 +1,5 @@
 ### ai.onnx
-#### Supported ops: 109/186
+#### Supported ops: 110/186
 _Common operators_:
 - [x] [Abs](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Abs)
 - [x] [Acos](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acos)
@@ -49,7 +49,7 @@ _Common operators_:
 - [x] [Erf](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Erf)
 - [x] [Exp](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Exp)
 - [x] [Expand](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Expand)
-- [ ] [EyeLike](https://github.com/onnx/onnx/blob/main/docs/Operators.md#EyeLike)
+- [x] [EyeLike](https://github.com/onnx/onnx/blob/main/docs/Operators.md#EyeLike)
 - [x] [Flatten](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Flatten)
 - [x] [Floor](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Floor)
 - [x] [GRU](https://github.com/onnx/onnx/blob/main/docs/Operators.md#GRU)
