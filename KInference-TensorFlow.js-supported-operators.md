@@ -1,5 +1,5 @@
 ### ai.onnx
-#### Supported ops: 111/186
+#### Supported ops: 112/186
 _Common operators_:
 - [x] [Abs](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Abs)
 - [x] [Acos](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acos)
@@ -101,7 +101,7 @@ _Common operators_:
 - [ ] [OptionalHasElement](https://github.com/onnx/onnx/blob/main/docs/Operators.md#OptionalHasElement)
 - [x] [Or](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Or)
 - [x] [Pad](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Pad)
-- [ ] [Pow](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Pow)
+- [x] [Pow](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Pow)
 - [ ] [QLinearConv](https://github.com/onnx/onnx/blob/main/docs/Operators.md#QLinearConv)
 - [ ] [QLinearMatMul](https://github.com/onnx/onnx/blob/main/docs/Operators.md#QLinearMatMul)
 - [ ] [QuantizeLinear](https://github.com/onnx/onnx/blob/main/docs/Operators.md#QuantizeLinear)
