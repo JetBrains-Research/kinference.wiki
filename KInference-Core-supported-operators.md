@@ -1,5 +1,5 @@
 ### ai.onnx
-#### Supported ops: 124/186
+#### Supported ops: 125/186
 _Common operators_:
 - [x] [Abs](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Abs)
 - [x] [Acos](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acos)
@@ -95,7 +95,7 @@ _Common operators_:
 - [ ] [NonMaxSuppression](https://github.com/onnx/onnx/blob/main/docs/Operators.md#NonMaxSuppression)
 - [x] [NonZero](https://github.com/onnx/onnx/blob/main/docs/Operators.md#NonZero)
 - [x] [Not](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Not)
-- [ ] [OneHot](https://github.com/onnx/onnx/blob/main/docs/Operators.md#OneHot)
+- [x] [OneHot](https://github.com/onnx/onnx/blob/main/docs/Operators.md#OneHot)
 - [ ] [Optional](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Optional)
 - [ ] [OptionalGetElement](https://github.com/onnx/onnx/blob/main/docs/Operators.md#OptionalGetElement)
 - [ ] [OptionalHasElement](https://github.com/onnx/onnx/blob/main/docs/Operators.md#OptionalHasElement)
