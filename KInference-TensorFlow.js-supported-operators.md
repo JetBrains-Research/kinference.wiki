@@ -1,5 +1,5 @@
 ### ai.onnx
-#### Supported ops: 113/186
+#### Supported ops: 114/186
 _Common operators_:
 - [x] [Abs](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Abs)
 - [x] [Acos](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acos)
@@ -13,7 +13,7 @@ _Common operators_:
 - [x] [Atan](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Atan)
 - [x] [Atanh](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Atanh)
 - [ ] [AveragePool](https://github.com/onnx/onnx/blob/main/docs/Operators.md#AveragePool)
-- [ ] [BatchNormalization](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BatchNormalization)
+- [x] [BatchNormalization](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BatchNormalization)
 - [ ] [Bernoulli](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Bernoulli)
 - [ ] [BitShift](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BitShift)
 - [ ] [BitwiseAnd](https://github.com/onnx/onnx/blob/main/docs/Operators.md#BitwiseAnd)
