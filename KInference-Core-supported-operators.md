@@ -191,7 +191,7 @@ _Functions_:
 - [ ] [ThresholdedRelu](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ThresholdedRelu)
 
 ### ai.onnx.ml
-#### Supported ops: 3/18
+#### Supported ops: 4/18
 - [ ] [ArrayFeatureExtractor](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ArrayFeatureExtractor)
 - [ ] [Binarizer](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Binarizer)
 - [ ] [CastMap](https://github.com/onnx/onnx/blob/main/docs/Operators.md#CastMap)
@@ -204,7 +204,7 @@ _Functions_:
 - [ ] [LinearRegressor](https://github.com/onnx/onnx/blob/main/docs/Operators.md#LinearRegressor)
 - [ ] [Normalizer](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Normalizer)
 - [ ] [OneHotEncoder](https://github.com/onnx/onnx/blob/main/docs/Operators.md#OneHotEncoder)
-- [ ] [SVMClassifier](https://github.com/onnx/onnx/blob/main/docs/Operators.md#SVMClassifier)
+- [x] [SVMClassifier](https://github.com/onnx/onnx/blob/main/docs/Operators.md#SVMClassifier)
 - [ ] [SVMRegressor](https://github.com/onnx/onnx/blob/main/docs/Operators.md#SVMRegressor)
 - [ ] [Scaler](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Scaler)
 - [x] [TreeEnsembleClassifier](https://github.com/onnx/onnx/blob/main/docs/Operators.md#TreeEnsembleClassifier)
