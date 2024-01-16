@@ -1,5 +1,5 @@
 ### ai.onnx
-#### Supported ops: 115/186
+#### Supported ops: 116/186
 _Common operators_:
 - [x] [Abs](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Abs)
 - [x] [Acos](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Acos)
@@ -32,7 +32,7 @@ _Common operators_:
 - [x] [ConcatFromSequence](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ConcatFromSequence)
 - [x] [Constant](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Constant)
 - [x] [ConstantOfShape](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ConstantOfShape)
-- [ ] [Conv](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Conv)
+- [x] [Conv](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Conv)
 - [ ] [ConvInteger](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ConvInteger)
 - [ ] [ConvTranspose](https://github.com/onnx/onnx/blob/main/docs/Operators.md#ConvTranspose)
 - [x] [Cos](https://github.com/onnx/onnx/blob/main/docs/Operators.md#Cos)
